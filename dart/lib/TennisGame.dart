@@ -1,4 +1,4 @@
- abstract class TennisGame {
-    void wonPoint(String playerName);
-    String getScore();
+abstract class TennisGame {
+  void wonPoint(String playerName);
+  String getScore();
 }
